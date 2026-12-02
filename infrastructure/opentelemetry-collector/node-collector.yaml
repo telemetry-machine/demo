@@ -134,15 +134,15 @@ spec:
         # Takes the node's name from the Kubernetes API, once, when the Collector
         # starts. By default a failed lookup gives no attributes, no error and no
         # retry, so host metrics would lack k8s.node.name until the next restart.
-        # Keep max_elapsed_time under the liveness probe's 30 s: the health check
-        # fails while the Collector retries.
+        # Keep max_elapsed_time well under 20 s: the health check fails while the
+        # Collector retries, and the liveness probe kills it 20-30 s after it starts.
         resource_detection/k8s_api:
           detectors: [k8s_api]
           override: false
           fail_on_missing_metadata: true
           retry:
             max_interval: 5s
-            max_elapsed_time: 20s
+            max_elapsed_time: 15s
       exporters:
         debug: null
         otlp_http/k8s_metrics:
