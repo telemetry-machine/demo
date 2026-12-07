@@ -59,7 +59,7 @@ for the details.
 | Component                       | Version                       |
 | ------------------------------- | ----------------------------- |
 | OpenTelemetry Demo              | 3.1.0 (chart 0.42.6)          |
-| OpenTelemetry Collector         | 0.164.0 (chart 0.178.1)       |
+| OpenTelemetry Collector         | 0.165.0 (chart 0.182.0)       |
 | Flux                            | 2.10.0                        |
 | Vertical Pod Autoscaler         | 1.8.1 (chart 0.15.0)          |
 

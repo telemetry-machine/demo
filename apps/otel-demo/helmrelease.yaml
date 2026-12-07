@@ -256,7 +256,7 @@ spec:
           metrics:
             enabled: false
       image:
-        tag: 0.164.0
+        tag: 0.165.0
       resources:
         requests:
           cpu: 25m
